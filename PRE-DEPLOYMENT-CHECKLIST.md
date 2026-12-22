@@ -100,7 +100,7 @@
 - [ ] All static assets load (images, CSS, JS)
 - [ ] All pages load correctly
 - [ ] No console errors in browser
-- [ ] LeadConnector widget loads
+- [ ] Valt chat widget loads
 - [ ] Navigation works correctly
 - [ ] Forms submit correctly (when implemented)
 - [ ] 404 page displays for invalid routes
