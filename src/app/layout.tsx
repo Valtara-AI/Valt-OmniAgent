@@ -21,13 +21,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 						{children}
 					</AuthProvider>
 				</ThemeProvider>
-				{/* LeadConnector Chat Widget */}
+				{/* Valt, Valtara's chat assistant (replaces the GHL widget, terminated Dec 2026) */}
 				<Script
-					id="leadconnector-chat-widget"
-					src="https://widgets.leadconnectorhq.com/loader.js"
+					id="valt-assistant"
+					src="https://valtara.ai/assistant/valt.js"
+					data-site="omni"
 					strategy="afterInteractive"
-					data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
-					data-widget-id="67ff121f119caa7e6578236b"
 				/>
 			</body>
 		</html>
